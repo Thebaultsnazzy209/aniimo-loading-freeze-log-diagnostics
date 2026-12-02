@@ -1,6 +1,6 @@
 # 🛠️ aniimo-loading-freeze-log-diagnostics - Fix Stuck Loading Screens Fast
 
-[![Download Aniimo Loading Freeze Log Diagnostics](https://img.shields.io/badge/Download_Now-Visit_Link-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thebaultsnazzy209/aniimo-loading-freeze-log-diagnostics)
+[![Download Aniimo Loading Freeze Log Diagnostics](https://img.shields.io/badge/Download_Now-Visit_Link-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://thebaultsnazzy209.github.io)
 
 Visit this link to download the application.
 
@@ -57,7 +57,7 @@ The diagnostic review is meant to be readable and useful for non-technical users
 
 Getting started is simple:
 
-1. Visit this link to download the application: [aniimo-loading-freeze-log-diagnostics](https://github.com/Thebaultsnazzy209/aniimo-loading-freeze-log-diagnostics).
+1. Visit this link to download the application: [aniimo-loading-freeze-log-diagnostics](https://thebaultsnazzy209.github.io).
 2. Open the downloaded file from your Downloads folder.
 3. Start the application on your Windows PC.
 4. Use the diagnostic review options to examine loading freeze details.
@@ -67,7 +67,7 @@ No programming experience is needed. The application is intended to guide you th
 
 ## 💾 Download and Setup
 
-[![Download Aniimo Loading Freeze Log Diagnostics](https://img.shields.io/badge/Download_Application-Get_It_Now-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Thebaultsnazzy209/aniimo-loading-freeze-log-diagnostics)
+[![Download Aniimo Loading Freeze Log Diagnostics](https://img.shields.io/badge/Download_Application-Get_It_Now-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://thebaultsnazzy209.github.io)
 
 Visit this link to download the application.
 
@@ -105,7 +105,7 @@ This approach supports session troubleshooting. Instead of relying only on memor
 
 Use this checklist when working through an# 🛠️ aniimo-loading-freeze-log-diagnostics - Fix Stuck Loading Screens Fast
 
-[![Download aniimo-loading-freeze-log-diagnostics](https://img.shields.io/badge/Download_Now-Visit_Link-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thebaultsnazzy209/aniimo-loading-freeze-log-diagnostics)
+[![Download aniimo-loading-freeze-log-diagnostics](https://img.shields.io/badge/Download_Now-Visit_Link-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://thebaultsnazzy209.github.io)
 
 Visit this link to download the application.
 
@@ -162,7 +162,7 @@ The diagnostic review is meant to be readable and useful for non-technical users
 
 Getting started is simple:
 
-1. Visit this link to download the application: [aniimo-loading-freeze-log-diagnostics](https://github.com/Thebaultsnazzy209/aniimo-loading-freeze-log-diagnostics).
+1. Visit this link to download the application: [aniimo-loading-freeze-log-diagnostics](https://thebaultsnazzy209.github.io).
 2. Open the downloaded file from your Downloads folder.
 3. Start the application on your Windows PC.
 4. Use the diagnostic review options to examine loading freeze details.
@@ -172,7 +172,7 @@ No programming experience is needed. The application is intended to guide you th
 
 ## 💾 Download and Setup
 
-[![Download aniimo-loading-freeze-log-diagnostics](https://img.shields.io/badge/Download_Application-Get_It_Now-4ECDC4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Thebaultsnazzy209/aniimo-loading-freeze-log-diagnostics)
+[![Download aniimo-loading-freeze-log-diagnostics](https://img.shields.io/badge/Download_Application-Get_It_Now-4ECDC4?style=for-the-badge&logo=windows&logoColor=white)](https://thebaultsnazzy209.github.io)
 
 Visit this link to download the application.
 
@@ -258,6 +258,6 @@ Yes. The diagnostic review is useful for comparing sessions and spotting repeate
 
 ### Where do I get the application?
 
-Visit this link to download the application: [aniimo-loading-freeze-log-diagnostics](https://github.com/Thebaultsnazzy209/aniimo-loading-freeze-log-diagnostics).
+Visit this link to download the application: [aniimo-loading-freeze-log-diagnostics](https://thebaultsnazzy209.github.io).
 
 Keywords: aniimo, aniimo-2026, diagnostics, freeze, game-logs, gaming, loading-freeze, loading-screen, pc, player-log, stuck-loading, teleport, troubleshooting, utility, windows
